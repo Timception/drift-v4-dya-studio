@@ -12,7 +12,7 @@ endif
 if SHIELD_DRIFT_DONGLE
 
 config ZMK_KEYBOARD_NAME
-	default "Drift TRK-D"
+	default "Drift V4 DYA"
 
 config ZMK_SPLIT_ROLE_CENTRAL
 	default y
